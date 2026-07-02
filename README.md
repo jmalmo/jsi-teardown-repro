@@ -1,6 +1,6 @@
 # jsi-teardown-repro
 
-Minimal reproducible example for [expo/expo#47449](https://github.com/expo/expo/issues/47449):
+Minimal reproducible example for [expo/expo#47454](https://github.com/expo/expo/issues/47454):
 `EXC_BAD_ACCESS` in `facebook::jsi::Pointer::~Pointer` when the last reference to an
 expo-modules `JavaScriptPromise` is dropped off the JS thread, or after
 `Updates.reloadAsync()` destroyed the runtime.
